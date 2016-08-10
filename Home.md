@@ -110,6 +110,7 @@ _finishing a playable build_
 * ~ you can see how far away you are from getting the next high score ~
 * ~ sparklits go off over the score when new high score is reached ~
 * ~ fix the instructional section ~
+* ~ submit app ~
 * add ads 
 * and payment to get rid of ads
 
