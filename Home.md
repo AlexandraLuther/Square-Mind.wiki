@@ -108,16 +108,20 @@ _finishing a playable build_
 * ~ change timing for slow level ~
 * ~ find six pastel colors ~
 * ~ you can see how far away you are from getting the next high score ~
-* ~ sparklits go off over the score when new high score is reached ~
-* ~ fix the instructional section ~
-* ~ submit app ~
-* add ads 
-* and payment to get rid of ads
 
 
 
 #### Week 8 
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* [goals for the week, should be finishing the polish -- demo day on Friday!]
+* ~ sparklits go off over the score when new high score is reached ~
+* ~ fix the instructional section ~
+* ~ submit app ~
+* ~ app being reviewed ~
+* app approved
+* ~ add ads ~
+* ~ connect to gamecenter ~
+* and payment to get rid of ads
+
 
 
 
